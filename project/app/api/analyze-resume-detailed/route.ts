@@ -107,7 +107,6 @@ export async function POST(request: NextRequest) {
       },
     ];
 
-    
     const modelNames = ['gemini-2.5-flash', 'gemini-2.0-flash', 'gemini-1.0'];
     let lastError: unknown = null;
 
