@@ -86,16 +86,18 @@ export const passwordAndTermsSchema = z.object({
     .boolean()
     .refine(val => val === true, 'You must agree to the Terms of Service and Privacy Policy'),
   marketing: z.boolean().optional(),
-}).refine(data => data.password === data.confirmPassword, {
-  message: "Passwords don't match",
-  path: ["confirmPassword"],
 });
 
 // Complete Sign Up Schema
-export const signUpSchema = userTypeSchema
+const signUpSchemaBase = userTypeSchema
   .merge(personalInfoSchema)
   .merge(organizationInfoSchema)
   .merge(passwordAndTermsSchema);
+
+export const signUpSchema = signUpSchemaBase.refine(data => data.password === data.confirmPassword, {
+  message: "Passwords don't match",
+  path: ["confirmPassword"],
+});
 
 // Type exports
 export type SignInFormData = z.infer<typeof signInSchema>;
