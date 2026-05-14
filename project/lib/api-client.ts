@@ -1,5 +1,6 @@
 // API endpoints for backend communication
-const API_BASE_URL = 'http://localhost:4000/api/auth/user';
+const API_BASE = process.env.NEXT_PUBLIC_API_BASE || 'http://localhost:4000';
+const API_BASE_URL = `${API_BASE}/api/auth/user`;
 
 export const apiClient = {
   // Sign in user
