@@ -1,0 +1,60 @@
+Q1: Design a simple, highly available URL shortening service. Describe the main components and trade-offs.
+(Suggested: API layer, storage choices (SQL/NoSQL), caching, Scalability and partitioning strategy, Data consistency and availability trade-offs)
+A: API layer story choices catching scalability strategy
+----------------
+Q2: difference between block level scope and function level scope
+(Suggested: Block scope (e.g., `let`, `const`) limits variable access to the nearest enclosing block (e.g., `{}`), while function scope (e.g., `var`) restricts access to the enclosing function., Block-scoped variables are hoisted but not initialized, causing a 'temporal dead zone' until declaration, whereas function-scoped variables are hoisted and initialized as `undefined`., Block scope enables finer-grained control over variable lifetime and reduces unintended leaks (e.g., loops), while function scope can lead to unintended global or outer-scope pollution.)
+A: block scope limit variable access to the nearest in closing block while functions ko press checked assessed to the inclosing function
+----------------
+Q3: How would you design a caching layer for a high-traffic web application?
+(Suggested: Choosing between in-memory (Redis) and distributed caching, Cache invalidation strategies, Handling cache misses and cold starts, Monitoring and scaling the caching layer)
+A: block scope limit variable access to the nearest in closing block while functions ko press checked assessed to the inclosing function
+----------------
+Q4: Design a simple, highly available URL shortening service. Describe the main components and trade-offs.
+(Suggested: API layer, storage choices (SQL/NoSQL), caching, Scalability and partitioning strategy, Data consistency and availability trade-offs)
+A: block scope limit variable access to the nearest in closing block while functions ko press checked assessed to the inclosing function
+----------------
+Q5: How would you design a scalable notification system for a messaging app?
+(Suggested: Component breakdown (e.g., message queue, database), Scalability considerations, Fault tolerance and reliability)
+A: block scope limit variable access to the nearest in closing block while functions ko press checked assessed to the inclosing function
+----------------
+Q6: Design a simple, highly available URL shortening service. Describe the main components and trade-offs.
+(Suggested: API layer, storage choices (SQL/NoSQL), caching, Scalability and partitioning strategy, Data consistency and availability trade-offs)
+A: block scope limit variable access to the nearest in closing block while functions ko press checked assessed to the inclosing function
+----------------
+Q7: Design a simple, highly available URL shortening service. Describe the main components and trade-offs.
+(Suggested: API layer, storage choices (SQL/NoSQL), caching, Scalability and partitioning strategy, Data consistency and availability trade-offs)
+A: block scope limit variable access to the nearest in closing block while functions ko press checked assessed to the inclosing function
+----------------
+Q8: How would you design a URL shortening service like bit.ly?
+(Suggested: High-level architecture overview, Database schema and choice of storage, Handling high traffic and scalability concerns)
+A: block scope limit variable access to the nearest in closing block while functions ko press checked assessed to the inclosing function
+----------------
+Q9: Design a simple, highly available URL shortening service. Describe the main components and trade-offs.
+(Suggested: API layer, storage choices (SQL/NoSQL), caching, Scalability and partitioning strategy, Data consistency and availability trade-offs)
+A: block scope limit variable access to the nearest in closing block while functions ko press checked assessed to the inclosing function
+----------------
+Q10: What is consistent hashing, and why is it useful?
+(Suggested: Consistent hashing is a distributed hashing technique that minimizes reorganization when nodes are added or removed in a system., It ensures even distribution of data across nodes, reducing hotspots and improving load balancing., Consistent hashing is particularly useful in distributed systems like caching and databases to maintain system stability during scaling.)
+A: block scope limit variable access to the nearest in closing block while functions ko press checked assessed to the inclosing function
+----------------
+Q11: How would you design a RESTful API for a book management system?
+(Suggested: Resource naming and endpoint design, HTTP methods and status codes, Considerations for scalability and security)
+A: block scope limit variable access to the nearest in closing block while functions ko press checked assessed to the inclosing function
+----------------
+Q12: How would you design a RESTful API for a blog platform?
+(Suggested: Endpoints, Authentication, Scalability)
+A: block scope limit variable access to the nearest in closing block while functions ko press checked assessed to the inclosing function
+----------------
+Q13: Design a simple, highly available URL shortening service. Describe the main components and trade-offs.
+(Suggested: API layer, storage choices (SQL/NoSQL), caching, Scalability and partitioning strategy, Data consistency and availability trade-offs)
+A: block scope limit variable access to the nearest in closing block while functions ko press checked assessed to the inclosing function
+----------------
+Q14: How would you design a URL shortening service like bit.ly?
+(Suggested: URL hashing algorithm, Database schema, Redirection mechanism, Analytics tracking)
+A: block scope limit variable access to the nearest in closing block while functions ko press checked assessed to the inclosing function
+----------------
+Q15: Design a simple, highly available URL shortening service. Describe the main components and trade-offs.
+(Suggested: API layer, storage choices (SQL/NoSQL), caching, Scalability and partitioning strategy, Data consistency and availability trade-offs)
+A: block scope limit variable access to the nearest in closing block while functions ko press checked assessed to the inclosing function
+----------------

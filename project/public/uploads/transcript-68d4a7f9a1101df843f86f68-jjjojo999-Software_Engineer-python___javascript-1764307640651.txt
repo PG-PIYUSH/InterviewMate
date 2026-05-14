@@ -1,0 +1,40 @@
+Q1: Explain the difference between Python's `list` and `tuple`.
+(Suggested: Mutability, Performance, Use cases)
+A: bol raha hoon Sun Le hello hello
+----------------
+Q2: How does JavaScript handle asynchronous operations?
+(Suggested: Event loop, Promises, Async/await)
+A: (No answer recorded)
+----------------
+Q3: Write a Python function to reverse a string without using built-in functions.
+(Suggested: Algorithm efficiency, Edge cases, Code readability)
+A: (No answer recorded)
+----------------
+Q4: Describe how you would debug a memory leak in a JavaScript application.
+(Suggested: Tools (e.g., Chrome DevTools), Common causes, Prevention strategies)
+A: (No answer recorded)
+----------------
+Q5: How would you design a RESTful API for a blog platform?
+(Suggested: Endpoints, Authentication, Scalability)
+A: (No answer recorded)
+----------------
+Q6: Explain the concept of closures in JavaScript.
+(Suggested: Definition, Practical examples, Common pitfalls)
+A: (No answer recorded)
+----------------
+Q7: What are Python decorators and how would you use them?
+(Suggested: Syntax, Use cases, Performance implications)
+A: (No answer recorded)
+----------------
+Q8: How do you ensure code quality in a collaborative Python project?
+(Suggested: Code reviews, Linting, Testing)
+A: (No answer recorded)
+----------------
+Q9: Write a JavaScript function to flatten a nested array.
+(Suggested: Recursion, Edge cases, Code readability)
+A: (No answer recorded)
+----------------
+Q10: What are the key differences between Python 2 and Python 3?
+(Suggested: Syntax changes, Library compatibility, Performance improvements)
+A: (No answer recorded)
+----------------

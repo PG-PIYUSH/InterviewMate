@@ -1,0 +1,24 @@
+Q1: difference between block level scope and function level scope
+(Suggested: )
+A: (No answer recorded)
+----------------
+Q2: How would you design a URL shortening service like bit.ly?
+(Suggested: URL hashing algorithm, Database schema, Redirection mechanism, Analytics tracking)
+A: (No answer recorded)
+----------------
+Q3: How would you design a rate-limiting system for an API?
+(Suggested: Token bucket or leaky bucket algorithm, Distributed vs in-memory rate limiting, Handling bursts and smoothing traffic, Storage considerations (Redis, database))
+A: (No answer recorded)
+----------------
+Q4: How would you design a scalable notification system for a messaging app?
+(Suggested: Component breakdown (e.g., message queue, database), Scalability considerations, Fault tolerance and reliability)
+A: (No answer recorded)
+----------------
+Q5: How would you design a caching layer for a high-traffic web application?
+(Suggested: Choosing between in-memory (Redis) and distributed caching, Cache invalidation strategies, Handling cache misses and cold starts, Monitoring and scaling the caching layer)
+A: (No answer recorded)
+----------------
+Q6: Describe how you would design a RESTful API for a todo application.
+(Suggested: Resource naming and endpoints (e.g., /todos, /todos/{id}), HTTP methods (GET, POST, PUT, DELETE), Authentication and authorization, Error handling and status codes)
+A: (No answer recorded)
+----------------

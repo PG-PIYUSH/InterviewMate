@@ -1,0 +1,40 @@
+Q1: Explain the difference between `==` and `.equals()` in Java.
+(Suggested: Reference comparison vs. content comparison, Overriding `.equals()` method, Example use cases)
+A: Tumhen Awaaz I Thi Abhi
+----------------
+Q2: What are the key principles of Object-Oriented Programming (OOP)?
+(Suggested: Encapsulation, Inheritance, Polymorphism, Abstraction)
+A: khud se nahin karna To Main Yahan per skip bhi kar sakta hun direct next question per a sakta hun
+----------------
+Q3: How does garbage collection work in Java?
+(Suggested: JVM's role in garbage collection, Generational garbage collection, Common garbage collectors like G1 and CMS)
+A: khud se nahin karna To Main Yahan per skip bhi kar sakta hun direct next question per a sakta hun
+----------------
+Q4: Describe the concept of multithreading in Java.
+(Suggested: Thread lifecycle, Synchronization, Thread pools and executors)
+A: khud se nahin karna To Main Yahan per skip bhi kar sakta hun direct next question per a sakta hun
+----------------
+Q5: What are the differences between `ArrayList` and `LinkedList` in Java?
+(Suggested: Internal data structure, Performance for different operations, Use cases for each)
+A: khud se nahin karna To Main Yahan per skip bhi kar sakta hun direct next question per a sakta hun
+----------------
+Q6: Explain how you would handle exceptions in Java.
+(Suggested: Checked vs. unchecked exceptions, Try-catch-finally block, Custom exceptions)
+A: khud se nahin karna To Main Yahan per skip bhi kar sakta hun direct next question per a sakta hun
+----------------
+Q7: What is the role of the `transient` keyword in Java?
+(Suggested: Serialization process, Use cases for `transient`, Impact on object state)
+A: khud se nahin karna To Main Yahan per skip bhi kar sakta hun direct next question per a sakta hun
+----------------
+Q8: How would you optimize a Java application for performance?
+(Suggested: Profiling tools, Memory management, Concurrency and parallelism)
+A: khud se nahin karna To Main Yahan per skip bhi kar sakta hun direct next question per a sakta hun
+----------------
+Q9: What are some common challenges when working with Large Language Models (LLMs)?
+(Suggested: Handling bias, Model interpretability, Resource constraints)
+A: khud se nahin karna To Main Yahan per skip bhi kar sakta hun direct next question per a sakta hun
+----------------
+Q10: Describe a project where you used Java and LLMs together.
+(Suggested: Project context, Technical implementation, Challenges faced and solutions)
+A: khud se nahin karna To Main Yahan per skip bhi kar sakta hun direct next question per a sakta hun
+----------------

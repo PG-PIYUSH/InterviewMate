@@ -1,0 +1,32 @@
+Q1: Explain the difference between an interface and an abstract class in Java.
+(Suggested: Definition and purpose of interfaces and abstract classes, Key differences in terms of methods, fields, and inheritance, Use cases for each)
+A: (No answer recorded)
+----------------
+Q2: How does the Java garbage collector work?
+(Suggested: Overview of garbage collection in Java, Different types of garbage collectors (e.g., G1, CMS), How objects are identified and collected)
+A: (No answer recorded)
+----------------
+Q3: Write a method to reverse a linked list in Java.
+(Suggested: Correct implementation of the reversal logic, Handling edge cases (e.g., empty list, single node), Time and space complexity analysis)
+A: (No answer recorded)
+----------------
+Q4: What are the advantages of using Spring Boot over traditional Spring framework?
+(Suggested: Auto-configuration and convention over configuration, Embedded server and simplified deployment, Ease of dependency management)
+A: (No answer recorded)
+----------------
+Q5: Describe a time when you had to debug a complex issue in a Java application.
+(Suggested: Explanation of the issue and its impact, Steps taken to diagnose and resolve the issue, Lessons learned from the experience)
+A: (No answer recorded)
+----------------
+Q6: How would you design a RESTful API for a book management system?
+(Suggested: Resource naming and endpoint design, HTTP methods and status codes, Considerations for scalability and security)
+A: (No answer recorded)
+----------------
+Q7: What is the difference between checked and unchecked exceptions in Java?
+(Suggested: Definition and examples of checked and unchecked exceptions, When to use each type, Best practices for exception handling)
+A: (No answer recorded)
+----------------
+Q8: Explain the concept of multithreading in Java and how you would ensure thread safety.
+(Suggested: Overview of threads and concurrency in Java, Common thread safety issues (e.g., race conditions), Synchronization mechanisms (e.g., locks, synchronized blocks))
+A: (No answer recorded)
+----------------

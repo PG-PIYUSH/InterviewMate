@@ -1,0 +1,40 @@
+Q1: What is the difference between verification and validation in software testing?
+(Suggested: Verification ensures the product is built correctly., Validation ensures the right product is built., Examples of verification and validation activities.)
+A: verification insures the product is built correctly validation ensure the right product is built verification and validation activities
+----------------
+Q2: Explain the concept of test case prioritization. Why is it important?
+(Suggested: Definition of test case prioritization., Importance in reducing risk and optimizing testing efforts., Examples of prioritization criteria.)
+A: definition of test case pritaization importance in and optimising testing effort
+----------------
+Q3: How would you handle a situation where a critical bug is found just before a release?
+(Suggested: Steps to assess the severity and impact of the bug., Communication with stakeholders., Decision-making process for delaying or proceeding with the release.)
+A: definition of test case pritaization importance in and optimising testing effort
+----------------
+Q4: What are the key components of a test plan?
+(Suggested: Objectives and scope of testing., Test strategy and approach., Resources, schedule, and deliverables.)
+A: definition of test case pritaization importance in and optimising testing effort
+----------------
+Q5: Describe the difference between black-box and white-box testing.
+(Suggested: Black-box testing focuses on functionality without knowledge of internal code., White-box testing involves testing internal structures or workings of an application., Examples of techniques used in each.)
+A: definition of test case pritaization importance in and optimising testing effort
+----------------
+Q6: How do you ensure test coverage is comprehensive?
+(Suggested: Use of traceability matrices., Prioritization of test cases based on risk., Regular review and updating of test cases.)
+A: definition of test case pritaization importance in and optimising testing effort
+----------------
+Q7: What tools have you used for test automation, and what are their advantages?
+(Suggested: Names of tools (e.g., Selenium, JUnit)., Advantages of each tool., Examples of projects where these tools were used.)
+A: definition of test case pritaization importance in and optimising testing effort
+----------------
+Q8: How do you handle disagreements with developers regarding bug severity?
+(Suggested: Approach to presenting evidence and rationale., Importance of maintaining professionalism., Escalation process if consensus cannot be reached.)
+A: definition of test case pritaization importance in and optimising testing effort
+----------------
+Q9: What is the role of a Quality Analyst in Agile development?
+(Suggested: Collaboration with developers and product owners., Continuous testing and feedback., Participation in sprint planning and retrospectives.)
+A: collaboration with developers and product owner continuous testing and feedback participation and sprint planning
+----------------
+Q10: Can you explain the concept of regression testing and when it is performed?
+(Suggested: Definition of regression testing., Purpose of ensuring new changes do not introduce defects., Typical scenarios for performing regression testing.)
+A: collaboration with developers and product owner continuous testing and feedback participation and sprint planning
+----------------

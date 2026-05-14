@@ -1,0 +1,40 @@
+Q1: Explain the difference between `let`, `const`, and `var` in JavaScript.
+(Suggested: Scope differences, Hoisting behavior, Reassignment and immutability)
+A: (No answer recorded)
+----------------
+Q2: How would you optimize the performance of a React application?
+(Suggested: Memoization techniques, Lazy loading components, Reducing re-renders)
+A: (No answer recorded)
+----------------
+Q3: Describe the CSS Box Model and its components.
+(Suggested: Content, padding, border, margin, Box-sizing property, Impact on layout)
+A: (No answer recorded)
+----------------
+Q4: How do you handle cross-browser compatibility issues?
+(Suggested: Feature detection, Polyfills, CSS prefixes)
+A: (No answer recorded)
+----------------
+Q5: Explain the concept of closures in JavaScript with an example.
+(Suggested: Definition of closures, Practical use cases, Lexical scoping)
+A: (No answer recorded)
+----------------
+Q6: What are the key differences between REST and GraphQL?
+(Suggested: Data fetching approach, Over-fetching vs under-fetching, Schema and flexibility)
+A: (No answer recorded)
+----------------
+Q7: How would you debug a memory leak in a JavaScript application?
+(Suggested: Tools like Chrome DevTools, Identifying circular references, Garbage collection)
+A: (No answer recorded)
+----------------
+Q8: Describe a challenging project you worked on and how you overcame the challenges.
+(Suggested: Specific challenge, Steps taken to resolve, Outcome and learnings)
+A: (No answer recorded)
+----------------
+Q9: How do you prioritize tasks when working on multiple projects?
+(Suggested: Task prioritization methods, Communication with stakeholders, Meeting deadlines)
+A: (No answer recorded)
+----------------
+Q10: Write a function to flatten a nested array in JavaScript.
+(Suggested: Recursive approach, Handling different levels of nesting, Edge cases)
+A: (No answer recorded)
+----------------

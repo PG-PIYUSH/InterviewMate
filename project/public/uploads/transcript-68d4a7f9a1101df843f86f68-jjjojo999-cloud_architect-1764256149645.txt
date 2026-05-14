@@ -1,0 +1,32 @@
+Q1: What are the key differences between Azure and AWS in terms of compute services?
+(Suggested: Compare Azure VMs and AWS EC2 instances, Discuss serverless options like Azure Functions and AWS Lambda, Mention container services like Azure Container Instances and AWS ECS)
+A: so the like both are the major cloud service providers we have for now and but the major differences like only the services name are quite different the EWS quite has like major market share like it contributes about the 20% of the total cloud service providers and their is leading in the second place and what like both in the AWS we know the server of the beams by the name ec2 and in the end we have the name such as virtual instances and they have different network configurations like deyar is network service group in but the VPN vpc structure in a w s cover
+----------------
+Q2: Explain the shared responsibility model in cloud computing. How does it apply to Azure and AWS?
+(Suggested: Define the shared responsibility model, Highlight differences in Azure and AWS implementations, Provide examples for IaaS, PaaS, and SaaS)
+A: so the like both are the major cloud service providers we have for now and but the major differences like only the services name are quite different the EWS quite has like major market share like it contributes about the 20% of the total cloud service providers and their is leading in the second place and what like both in the AWS we know the server of the beams by the name ec2 and in the end we have the name such as virtual instances and they have different network configurations like deyar is network service group in but the VPN vpc structure in a w s cover
+----------------
+Q3: How would you design a highly available web application across multiple regions in AWS?
+(Suggested: Discuss using multiple Availability Zones, Mention load balancing with ELB/ALB, Include database replication strategies)
+A: ke this and this
+----------------
+Q4: What are the main storage options in Azure and AWS? When would you choose one over the other?
+(Suggested: Compare Azure Blob Storage and AWS S3, Discuss block storage options, Mention use cases for each service)
+A: ke this and this
+----------------
+Q5: Describe a time when you had to troubleshoot a performance issue in a cloud environment. What was your approach?
+(Suggested: Explain the problem clearly, Describe diagnostic tools used, Share lessons learned)
+A: (No answer recorded)
+----------------
+Q6: How do Azure Resource Manager and AWS CloudFormation help in infrastructure management?
+(Suggested: Explain infrastructure as code concepts, Compare template structures, Discuss version control benefits)
+A: okay and this is and
+----------------
+Q7: What networking concepts are important when designing a hybrid cloud solution?
+(Suggested: Discuss VPN and ExpressRoute/Direct Connect, Explain network security considerations, Address latency and bandwidth requirements)
+A: (No answer recorded)
+----------------
+Q8: How would you explain cloud cost optimization strategies to a non-technical stakeholder?
+(Suggested: Discuss right-sizing instances, Mention reserved instances/savings plans, Explain monitoring and tagging strategies)
+A: (No answer recorded)
+----------------

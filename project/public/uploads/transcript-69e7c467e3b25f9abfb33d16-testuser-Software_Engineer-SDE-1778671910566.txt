@@ -1,0 +1,60 @@
+Q1: How would you design a URL shortening service like bit.ly?
+(Suggested: High-level architecture overview, Database schema and choice of storage, Handling high traffic and scalability concerns)
+A: high level architecture overview database schema and choice of storage handling high traffic and kelvintic concern
+----------------
+Q2: Design a simple, highly available URL shortening service. Describe the main components and trade-offs.
+(Suggested: API layer, storage choices (SQL/NoSQL), caching, Scalability and partitioning strategy, Data consistency and availability trade-offs)
+A: API layer storage choices scalability and partitioning strategy data consistancy and available to trade of
+----------------
+Q3: Design a simple, highly available URL shortening service. Describe the main components and trade-offs.
+(Suggested: API layer, storage choices (SQL/NoSQL), caching, Scalability and partitioning strategy, Data consistency and availability trade-offs)
+A: API layer storage choices scalability and partitioning strategy data consistancy and available to trade of
+----------------
+Q4: difference between block level scope and function level scope
+(Suggested: Block scope (e.g., `let`, `const`) limits variable access to the nearest enclosing block (e.g., `{}`), while function scope (e.g., `var`) restricts access to the enclosing function., Block-scoped variables are hoisted but not initialized, causing a 'temporal dead zone' until declaration, whereas function-scoped variables are hoisted and initialized as `undefined`., Block scope enables finer-grained control over variable lifetime and reduces unintended leaks (e.g., loops), while function scope can lead to unintended global or outer-scope pollution.)
+A: API layer storage choices scalability and partitioning strategy data consistancy and available to trade of
+----------------
+Q5: How would you design a rate-limiting system for an API?
+(Suggested: Token bucket or leaky bucket algorithm, Distributed vs in-memory rate limiting, Handling bursts and smoothing traffic, Storage considerations (Redis, database))
+A: API layer storage choices scalability and partitioning strategy data consistancy and available to trade of
+----------------
+Q6: Design a simple, highly available URL shortening service. Describe the main components and trade-offs.
+(Suggested: API layer, storage choices (SQL/NoSQL), caching, Scalability and partitioning strategy, Data consistency and availability trade-offs)
+A: API layer storage choices scalability and partitioning strategy data consistancy and available to trade of
+----------------
+Q7: Design a simple, highly available URL shortening service. Describe the main components and trade-offs.
+(Suggested: API layer, storage choices (SQL/NoSQL), caching, Scalability and partitioning strategy, Data consistency and availability trade-offs)
+A: API layer storage choices scalability and partitioning strategy data consistancy and available to trade of
+----------------
+Q8: Describe how you would design a RESTful API for a todo application.
+(Suggested: Resource naming and endpoints (e.g., /todos, /todos/{id}), HTTP methods (GET, POST, PUT, DELETE), Authentication and authorization, Error handling and status codes)
+A: API layer storage choices scalability and partitioning strategy data consistancy and available to trade of
+----------------
+Q9: Design a simple, highly available URL shortening service. Describe the main components and trade-offs.
+(Suggested: API layer, storage choices (SQL/NoSQL), caching, Scalability and partitioning strategy, Data consistency and availability trade-offs)
+A: API layer storage choices scalability and partitioning strategy data consistancy and available to trade of
+----------------
+Q10: Design a simple, highly available URL shortening service. Describe the main components and trade-offs.
+(Suggested: API layer, storage choices (SQL/NoSQL), caching, Scalability and partitioning strategy, Data consistency and availability trade-offs)
+A: API layer storage choices scalability and partitioning strategy data consistancy and available to trade of
+----------------
+Q11: How would you design a scalable notification system for a messaging app?
+(Suggested: Component breakdown (e.g., message queue, database), Scalability considerations, Fault tolerance and reliability)
+A: component breakdown message kyu scalability tolerance reliability
+----------------
+Q12: How would you design a RESTful API for a book management system?
+(Suggested: Resource naming and endpoint design, HTTP methods and status codes, Considerations for scalability and security)
+A: component breakdown message kyu scalability tolerance reliability
+----------------
+Q13: Design a simple, highly available URL shortening service. Describe the main components and trade-offs.
+(Suggested: API layer, storage choices (SQL/NoSQL), caching, Scalability and partitioning strategy, Data consistency and availability trade-offs)
+A: component breakdown message kyu scalability tolerance reliability
+----------------
+Q14: How would you design a caching layer for a high-traffic web application?
+(Suggested: Choosing between in-memory (Redis) and distributed caching, Cache invalidation strategies, Handling cache misses and cold starts, Monitoring and scaling the caching layer)
+A: component breakdown message kyu scalability tolerance reliability
+----------------
+Q15: How would you design a RESTful API for a blog platform?
+(Suggested: Endpoints, Authentication, Scalability)
+A: component breakdown message kyu scalability tolerance reliability
+----------------

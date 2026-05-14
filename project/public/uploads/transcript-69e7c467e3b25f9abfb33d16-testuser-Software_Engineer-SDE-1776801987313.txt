@@ -1,0 +1,40 @@
+Q1: Explain the difference between REST and GraphQL APIs. When would you choose one over the other?
+(Suggested: REST is resource-based, GraphQL is query-based, REST has fixed endpoints, GraphQL allows flexible queries, Performance considerations (over-fetching vs under-fetching), Use cases for each (e.g., mobile apps vs complex data requirements))
+A: (No answer recorded)
+----------------
+Q2: How would you design a rate-limiting system for an API?
+(Suggested: Token bucket or leaky bucket algorithm, Distributed vs in-memory rate limiting, Handling bursts and smoothing traffic, Storage considerations (Redis, database))
+A: distribute buses in memory rates Limited basis
+----------------
+Q3: Write a function to validate if a string has balanced parentheses.
+(Suggested: Stack-based approach, Edge cases (empty string, nested parentheses), Time/space complexity analysis)
+A: education
+----------------
+Q4: Describe how you would optimize a slow database query.
+(Suggested: Analyzing query execution plan, Indexing strategies, Query restructuring, Caching approaches)
+A: education time
+----------------
+Q5: Explain the CAP theorem and how it applies to distributed systems.
+(Suggested: Consistency, Availability, Partition Tolerance definitions, Tradeoffs between CA, CP, AP systems, Real-world examples of each approach)
+A: consistency availability of between csep system Real world
+----------------
+Q6: How do you handle errors in an asynchronous codebase?
+(Suggested: Promise rejection handling, Async/await error patterns, Global error handlers, Logging and monitoring strategies)
+A: consistency availability of between csep system Real world
+----------------
+Q7: Describe a challenging technical problem you solved recently.
+(Suggested: Clear problem definition, Solution approach and alternatives considered, Lessons learned, Impact of the solution)
+A: consistency availability of between csep system Real world
+----------------
+Q8: How would you design a URL shortening service like bit.ly?
+(Suggested: URL hashing algorithm, Database schema, Redirection mechanism, Analytics tracking)
+A: consistency availability of between csep system Real world
+----------------
+Q9: What are the advantages of using containers (Docker) in development?
+(Suggested: Environment consistency, Isolation and dependency management, CI/CD integration, Resource efficiency)
+A: consistency availability of between csep system Real world
+----------------
+Q10: Explain how you would implement a retry mechanism for failed API calls.
+(Suggested: Exponential backoff strategy, Circuit breaker pattern, Idempotency considerations, Logging and monitoring)
+A: consistency availability of between csep system Real world
+----------------

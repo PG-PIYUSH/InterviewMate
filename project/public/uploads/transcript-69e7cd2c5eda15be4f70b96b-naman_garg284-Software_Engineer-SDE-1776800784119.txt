@@ -1,0 +1,40 @@
+Q1: Explain the difference between `let`, `const`, and `var` in JavaScript.
+(Suggested: Scope differences, Hoisting behavior, Reassignment and immutability)
+A: (No answer recorded)
+----------------
+Q2: How would you optimize the performance of a React application?
+(Suggested: Memoization techniques, Lazy loading components, Reducing re-renders)
+A: (No answer recorded)
+----------------
+Q3: Describe how you would handle cross-browser compatibility issues.
+(Suggested: Using polyfills, CSS vendor prefixes, Testing on multiple browsers)
+A: (No answer recorded)
+----------------
+Q4: What is the Virtual DOM and how does it improve performance in React?
+(Suggested: Explanation of Virtual DOM, Comparison with real DOM, Efficient updates)
+A: (No answer recorded)
+----------------
+Q5: How do you manage state in a large-scale React application?
+(Suggested: State management libraries, Context API, Component state vs global state)
+A: (No answer recorded)
+----------------
+Q6: Explain the concept of closures in JavaScript with an example.
+(Suggested: Definition of closures, Practical example, Use cases)
+A: (No answer recorded)
+----------------
+Q7: How would you implement responsive design in a web application?
+(Suggested: Media queries, Flexbox and Grid, Mobile-first approach)
+A: (No answer recorded)
+----------------
+Q8: Describe a challenging bug you encountered and how you resolved it.
+(Suggested: Description of the bug, Debugging process, Solution and learning)
+A: (No answer recorded)
+----------------
+Q9: What are some best practices for writing clean and maintainable CSS?
+(Suggested: BEM methodology, Avoiding !important, Modular CSS)
+A: (No answer recorded)
+----------------
+Q10: How do you ensure accessibility in your frontend applications?
+(Suggested: Semantic HTML, ARIA roles, Keyboard navigation)
+A: (No answer recorded)
+----------------

@@ -1,0 +1,40 @@
+Q1: Explain the difference between `let`, `const`, and `var` in JavaScript.
+(Suggested: Scope differences, Hoisting behavior, Reassignment and immutability)
+A: speech kar raha hai na Ho
+----------------
+Q2: How would you optimize the performance of a React application?
+(Suggested: Use of React.memo, Lazy loading components, Avoiding unnecessary re-renders)
+A: type
+----------------
+Q3: Describe the CSS Box Model and its components.
+(Suggested: Content, padding, border, margin, Box-sizing property, Impact on layout)
+A: type
+----------------
+Q4: How do you handle asynchronous operations in JavaScript?
+(Suggested: Promises, Async/await, Error handling)
+A: type
+----------------
+Q5: What is the Virtual DOM and how does it improve performance in React?
+(Suggested: Explanation of Virtual DOM, Diffing algorithm, Benefits over direct DOM manipulation)
+A: type
+----------------
+Q6: Explain the concept of closures in JavaScript with an example.
+(Suggested: Definition of closures, Practical example, Use cases)
+A: type
+----------------
+Q7: How would you implement a responsive design using CSS?
+(Suggested: Media queries, Flexbox and Grid, Viewport units)
+A: type
+----------------
+Q8: Describe a challenging project you worked on and how you overcame the challenges.
+(Suggested: Specific challenge, Problem-solving approach, Outcome and learnings)
+A: type
+----------------
+Q9: How do you ensure code quality in a team environment?
+(Suggested: Code reviews, Linting and formatting tools, Testing practices)
+A: type
+----------------
+Q10: Write a function to reverse a string in JavaScript.
+(Suggested: Correct implementation, Edge cases handling, Efficiency)
+A: type
+----------------

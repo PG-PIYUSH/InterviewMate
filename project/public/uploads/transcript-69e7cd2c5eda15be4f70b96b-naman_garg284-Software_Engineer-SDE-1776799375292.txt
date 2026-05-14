@@ -1,0 +1,40 @@
+Q1: Explain the difference between `let`, `const`, and `var` in JavaScript.
+(Suggested: Scope differences, Hoisting behavior, Reassignment and immutability)
+A: (No answer recorded)
+----------------
+Q2: How would you optimize the performance of a React application?
+(Suggested: Memoization techniques, Lazy loading components, Reducing re-renders)
+A: (No answer recorded)
+----------------
+Q3: Describe how you would implement a responsive design using CSS.
+(Suggested: Media queries, Flexbox/Grid layout, Viewport units)
+A: (No answer recorded)
+----------------
+Q4: What is the Virtual DOM and how does it improve performance in React?
+(Suggested: Explanation of Virtual DOM, Comparison with real DOM, Reconciliation process)
+A: (No answer recorded)
+----------------
+Q5: How do you handle state management in a large-scale React application?
+(Suggested: Context API, State management libraries (e.g., Redux), Component state vs global state)
+A: (No answer recorded)
+----------------
+Q6: Explain the concept of closures in JavaScript with an example.
+(Suggested: Definition of closures, Practical example, Use cases in real-world applications)
+A: (No answer recorded)
+----------------
+Q7: Describe a challenging project you worked on and how you overcame the difficulties.
+(Suggested: Specific challenge faced, Steps taken to resolve, Outcome and lessons learned)
+A: (No answer recorded)
+----------------
+Q8: How do you ensure cross-browser compatibility in your frontend projects?
+(Suggested: Browser testing tools, Polyfills and fallbacks, CSS and JavaScript compatibility)
+A: (No answer recorded)
+----------------
+Q9: What are the key differences between REST and GraphQL?
+(Suggested: Data fetching mechanisms, Flexibility vs rigidity, Use cases for each)
+A: (No answer recorded)
+----------------
+Q10: How do you approach debugging a frontend issue?
+(Suggested: Tools used (e.g., browser dev tools), Steps to isolate the issue, Common pitfalls)
+A: (No answer recorded)
+----------------

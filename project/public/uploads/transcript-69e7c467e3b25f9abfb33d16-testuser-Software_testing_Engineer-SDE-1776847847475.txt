@@ -1,0 +1,40 @@
+Q1: What are the key differences between manual testing and automation testing?
+(Suggested: Speed and efficiency, Repeatability, Human error reduction)
+A: efficiency repetibility human error reduction
+----------------
+Q2: Explain the concept of test automation frameworks. What are the different types?
+(Suggested: Modular framework, Data-driven framework, Keyword-driven framework)
+A: modular Framework data driven Framework keyword driven framework
+----------------
+Q3: How would you handle dynamic elements in Selenium WebDriver?
+(Suggested: Using XPath or CSS selectors, Explicit waits, Handling dynamic IDs)
+A: expat CSS selector explicit weights handling dynamic IDs
+----------------
+Q4: What is the importance of continuous integration in automation testing?
+(Suggested: Early bug detection, Automated test execution, Integration with CI tools)
+A: expat CSS selector explicit weights handling dynamic IDs
+----------------
+Q5: Describe a challenging bug you encountered during testing and how you resolved it.
+(Suggested: Bug identification, Steps to reproduce, Resolution and learning)
+A: expat CSS selector explicit weights handling dynamic IDs
+----------------
+Q6: What are the key considerations when selecting test cases for automation?
+(Suggested: Frequency of execution, Complexity, Business criticality)
+A: expat CSS selector explicit weights handling dynamic IDs
+----------------
+Q7: How do you ensure the maintainability of your automation scripts?
+(Suggested: Code readability, Modular design, Regular code reviews)
+A: expat CSS selector explicit weights handling dynamic IDs
+----------------
+Q8: What tools have you used for API testing, and how do you approach it?
+(Suggested: Tools like Postman or SoapUI, Test case design, Validation of responses)
+A: expat CSS selector explicit weights handling dynamic IDs
+----------------
+Q9: How do you handle test data management in automation testing?
+(Suggested: Data generation, Data isolation, Reusability)
+A: data generation data isolation reusability
+----------------
+Q10: What is your approach to debugging failing automation tests?
+(Suggested: Log analysis, Reproducing the issue, Collaboration with developers)
+A: data generation data isolation reusability
+----------------

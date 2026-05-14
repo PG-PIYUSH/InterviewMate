@@ -1,0 +1,40 @@
+Q1: What is the difference between manual testing and automation testing?
+(Suggested: Definition of manual and automation testing, Key differences in approach and execution, Pros and cons of each method)
+A: definition of manual and automation testing
+----------------
+Q2: Explain the Page Object Model (POM) design pattern in automation testing.
+(Suggested: Definition and purpose of POM, How it improves maintainability and reusability, Example of implementation in a framework)
+A: purpose of Pom improvement enability
+----------------
+Q3: How would you handle dynamic elements in Selenium WebDriver?
+(Suggested: Explanation of dynamic elements, Use of explicit waits (WebDriverWait), Strategies like XPath axes or CSS selectors)
+A: purpose of Pom improvement enability
+----------------
+Q4: Describe a challenging bug you found and how you resolved it.
+(Suggested: Context of the bug (application, impact), Steps taken to identify and reproduce it, Solution implemented and lessons learned)
+A: purpose of Pom improvement enability
+----------------
+Q5: What are the key components of a good test automation framework?
+(Suggested: Modularity and reusability, Reporting and logging mechanisms, Integration with CI/CD pipelines)
+A: purpose of Pom improvement enability
+----------------
+Q6: How do you prioritize test cases for automation?
+(Suggested: Factors like frequency of execution and business criticality, ROI considerations, Risk-based prioritization)
+A: purpose of Pom improvement enability
+----------------
+Q7: Explain the difference between unit testing, integration testing, and end-to-end testing.
+(Suggested: Definitions and scope of each testing type, Examples of tools or frameworks used, When to use each type)
+A: purpose of Pom improvement enability
+----------------
+Q8: How would you approach testing a REST API?
+(Suggested: Tools like Postman or RestAssured, Key aspects to test (status codes, response time, data validation), Automation strategies)
+A: purpose of Pom improvement enability
+----------------
+Q9: What is your experience with continuous integration and continuous deployment (CI/CD) in testing?
+(Suggested: Integration of automated tests in CI/CD pipelines, Tools like Jenkins, GitHub Actions, or CircleCI, Handling test failures in pipelines)
+A: purpose of Pom improvement enability
+----------------
+Q10: Why do you want to join our startup as an automation testing engineer?
+(Suggested: Alignment with company mission or product, Interest in startup culture and challenges, Career growth opportunities)
+A: purpose of Pom improvement enability
+----------------

@@ -1,0 +1,40 @@
+Q1: What is the difference between manual testing and automation testing?
+(Suggested: Definition of manual testing, Definition of automation testing, Key differences and use cases)
+A: manual testing definition automation testing
+----------------
+Q2: Explain the concept of test automation frameworks. Can you name a few popular ones?
+(Suggested: Definition of test automation frameworks, Examples like Selenium, TestNG, JUnit, Advantages of using frameworks)
+A: selenium test ngj unit frameworks J unit
+----------------
+Q3: How would you handle dynamic elements in Selenium WebDriver?
+(Suggested: Explanation of dynamic elements, Use of XPath or CSS selectors, Handling waits and synchronization)
+A: selenium test ngj unit frameworks J unit
+----------------
+Q4: What are the key components of a test automation strategy?
+(Suggested: Test planning and scope, Tool selection, Test case design and execution, Reporting and maintenance)
+A: selenium test ngj unit frameworks J unit
+----------------
+Q5: Can you explain the difference between unit testing and integration testing?
+(Suggested: Definition of unit testing, Definition of integration testing, Key differences and examples)
+A: unit testing integration testing
+----------------
+Q6: What is the importance of continuous integration in automation testing?
+(Suggested: Definition of continuous integration, Role in automation testing, Benefits like early bug detection)
+A: unit testing integration testing
+----------------
+Q7: How do you ensure the reliability of automated tests?
+(Suggested: Proper test case design, Use of assertions, Handling flaky tests, Regular maintenance)
+A: unit testing integration testing
+----------------
+Q8: Describe a challenging bug you encountered and how you resolved it.
+(Suggested: Description of the bug, Steps taken to diagnose, Solution implemented, Lessons learned)
+A: unit testing integration testing
+----------------
+Q9: How do you prioritize test cases for automation?
+(Suggested: Criteria like frequency of execution, Criticality of the feature, Complexity of manual testing, ROI of automation)
+A: unit testing integration testing
+----------------
+Q10: What is your approach to learning new automation tools or technologies?
+(Suggested: Steps taken to learn, Resources used, Practical application, Continuous improvement)
+A: unit testing integration testing
+----------------

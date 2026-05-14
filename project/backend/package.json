@@ -1,0 +1,38 @@
+{
+  "name": "project-backend",
+  "version": "0.1.0",
+  "private": true,
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "nodemon src/index.js",
+    "dev": "nodemon --watch src --exec node src/index.js",
+    "lint": "echo \"No linter configured\""
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.899.0",
+    "@elevenlabs/elevenlabs-js": "^2.24.1",
+    "@vapi-ai/server-sdk": "^0.10.2",
+    "@vapi-ai/web": "^2.4.0",
+    "axios": "^1.13.2",
+    "bcryptjs": "^3.0.2",
+    "bullmq": "^5.58.9",
+    "cheerio": "^1.1.2",
+    "cors": "^2.8.5",
+    "csv-writer": "^1.6.0",
+    "dotenv": "^16.1.4",
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.18.2",
+    "morgan": "^1.10.0",
+    "multer": "^2.0.2",
+    "node-fetch": "^2.7.0",
+    "puppeteer": "^24.29.1",
+    "redis": "^5.8.2",
+    "uuid": "^13.0.0",
+    "validator": "^13.15.15"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  }
+}

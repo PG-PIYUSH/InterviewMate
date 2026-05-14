@@ -1,0 +1,40 @@
+Q1: Explain the difference between manual testing and automation testing.
+(Suggested: Definition of manual testing, Definition of automation testing, Key differences and use cases)
+A: manual testing Automation Testing use cases
+----------------
+Q2: What are the key components of a test automation framework?
+(Suggested: Test libraries, Test data management, Reporting mechanisms, Integration with CI/CD)
+A: test libraries test data management reporting mechanism
+----------------
+Q3: How would you handle flaky tests in an automated test suite?
+(Suggested: Identifying root causes, Isolating flaky tests, Implementing retries, Monitoring and reporting)
+A: test libraries test data management reporting mechanism
+----------------
+Q4: Describe a scenario where you would prefer manual testing over automation testing.
+(Suggested: Exploratory testing, Usability testing, One-time test scenarios, Complex user interactions)
+A: test libraries test data management reporting mechanism
+----------------
+Q5: What is the importance of test data management in automation testing?
+(Suggested: Ensuring data consistency, Handling edge cases, Data privacy and security, Reusability of test data)
+A: test libraries test data management reporting mechanism
+----------------
+Q6: How do you ensure that your automated tests are maintainable?
+(Suggested: Code readability, Modular design, Regular refactoring, Documentation)
+A: test libraries test data management reporting mechanism
+----------------
+Q7: Can you explain the concept of continuous testing in DevOps?
+(Suggested: Integration with CI/CD pipelines, Automated test execution, Feedback loops, Shift-left testing)
+A: test libraries test data management reporting mechanism
+----------------
+Q8: What tools have you used for automation testing, and why did you choose them?
+(Suggested: Tool selection criteria, Experience with specific tools, Pros and cons of chosen tools)
+A: test libraries test data management reporting mechanism
+----------------
+Q9: Describe a challenging bug you encountered and how you resolved it.
+(Suggested: Bug identification, Debugging process, Collaboration with team, Final resolution)
+A: test libraries test data management reporting mechanism
+----------------
+Q10: How do you prioritize test cases in a project with tight deadlines?
+(Suggested: Risk-based testing, Critical functionality, Regression testing, Time management)
+A: test libraries test data management reporting mechanism
+----------------

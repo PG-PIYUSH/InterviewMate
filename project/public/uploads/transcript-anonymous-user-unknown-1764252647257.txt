@@ -1,0 +1,12 @@
+Q1: Tell me about a time you faced a difficult technical problem and how you solved it.
+(Suggested: Context: what was the problem?, Action: what steps did you take?, Result: what was the outcome and impact?)
+A: so like one of the time like when our internal hacked in team was never to layout the feature under the tour time limits so I tried to loot the take the initiative venting The Blame On Me and what else
+----------------
+Q2: Design a simple, highly available URL shortening service. Describe the main components and trade-offs.
+(Suggested: API layer, storage choices (SQL/NoSQL), caching, Scalability and partitioning strategy, Data consistency and availability trade-offs)
+A: so like one of the time like when our internal hacked in team was never to layout the feature under the tour time limits so I tried to loot the take the initiative venting The Blame On Me and what else
+----------------
+Q3: Write a function to detect if a linked list has a cycle. Explain complexity.
+(Suggested: Use Floyd’s tortoise and hare algorithm, O(n) time, O(1) space)
+A: so like one of the time like when our internal hacked in team was never to layout the feature under the tour time limits so I tried to loot the take the initiative venting The Blame On Me and what else
+----------------

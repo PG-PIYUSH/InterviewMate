@@ -1,0 +1,40 @@
+Q1: Explain the difference between a list and a tuple in Python.
+(Suggested: Mutability (lists are mutable, tuples are immutable), Performance implications (tuples are generally faster), Use cases (lists for dynamic data, tuples for fixed data))
+A: so listen
+----------------
+Q2: How would you optimize a slow-running Python script?
+(Suggested: Profiling the code to identify bottlenecks, Using built-in functions and libraries for performance, Leveraging multiprocessing or threading where applicable, Memory management techniques)
+A: order data structure in Python but the
+----------------
+Q3: Describe how you would design a RESTful API for a todo application.
+(Suggested: Resource naming and endpoints (e.g., /todos, /todos/{id}), HTTP methods (GET, POST, PUT, DELETE), Authentication and authorization, Error handling and status codes)
+A: okay so let me first start with the Rasool API like in the rest to Lipi try that very very much like get post delete and for the get and postpaid like they get is used to bandias receiving the data from the server and may be used for post and put where we want to like update the data or like send the data to the server and with the and how would it actually we need some factors like we need requires not body and we can definitely answer it
+----------------
+Q4: What are decorators in Python, and how would you use them?
+(Suggested: Definition and syntax of decorators, Common use cases (logging, timing, authentication), Writing a custom decorator)
+A: show me the decorator it is used like to announce the announce the current functionality of any function and with the decorators we can implement any class on any Constructor and such things like that
+----------------
+Q5: Explain the Global Interpreter Lock (GIL) in Python and its implications.
+(Suggested: What the GIL is and why it exists, Impact on multi-threading, Workarounds (multiprocessing, async programming))
+A: Swaraj gel stands for the Global intermetal or can it does like that it locks all the in
+----------------
+Q6: How would you handle a situation where a teammate disagrees with your technical approach?
+(Suggested: Active listening to understand their perspective, Providing data or evidence to support your approach, Finding a compromise or alternative solution, Escalating to a higher authority if necessary)
+A: Swaraj gel stands for the Global intermetal or can it does like that it locks all the in
+----------------
+Q7: Write a function to find the first non-repeating character in a string.
+(Suggested: Efficient use of data structures (e.g., dictionaries), Time and space complexity analysis, Edge cases (empty string, all repeating characters))
+A: Swaraj gel stands for the Global intermetal or can it does like that it locks all the in
+----------------
+Q8: What are some common pitfalls when working with Python's multiprocessing module?
+(Suggested: Pickling errors and how to avoid them, Memory usage and process overhead, Synchronization issues (locks, queues))
+A: Swaraj gel stands for the Global intermetal or can it does like that it locks all the in
+----------------
+Q9: Describe a time when you had to learn a new technology quickly to complete a project.
+(Suggested: Identifying key resources for learning, Breaking down the problem into manageable parts, Applying the new knowledge effectively, Outcome and lessons learned)
+A: Swaraj gel stands for the Global intermetal or can it does like that it locks all the in
+----------------
+Q10: How would you design a caching layer for a high-traffic web application?
+(Suggested: Choosing between in-memory (Redis) and distributed caching, Cache invalidation strategies, Handling cache misses and cold starts, Monitoring and scaling the caching layer)
+A: Swaraj gel stands for the Global intermetal or can it does like that it locks all the in
+----------------

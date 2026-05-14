@@ -1,0 +1,12 @@
+Q1: Tell me about a time you faced a difficult technical problem and how you solved it.
+(Suggested: Context: what was the problem?, Action: what steps did you take?, Result: what was the outcome and impact?)
+A: okay so the time when I got one technical problem was like in the basis of the media soup when we were trying to make a video calling platform and the application was had Legacy code about the media soon and they were translation in to the like they were transaction their architecture not just go and but media soup support is not available for goaling and then I had to make a particular library or the open source work for at particular operation
+----------------
+Q2: Design a simple, highly available URL shortening service. Describe the main components and trade-offs.
+(Suggested: API layer, storage choices (SQL/NoSQL), caching, Scalability and partitioning strategy, Data consistency and availability trade-offs)
+A: so like we can make our own URL shorting service using the cashing services like reddish and for that like we can trace the uses IP or the users unique ID and something like that from the stock and or whatever and we can set it up like a key value database using the red is and then we can satellite if a particular user has a short like they are trying to make us URL shortness so the you are a short note on the particular the underlink I like the key value services like something like that
+----------------
+Q3: Write a function to detect if a linked list has a cycle. Explain complexity.
+(Suggested: Use Floyd’s tortoise and hare algorithm, O(n) time, O(1) space)
+A: so like we can make our own URL shorting service using the cashing services like reddish and for that like we can trace the uses IP or the users unique ID and something like that from the stock and or whatever and we can set it up like a key value database using the red is and then we can satellite if a particular user has a short like they are trying to make us URL shortness so the you are a short note on the particular the underlink I like the key value services like something like that
+----------------
